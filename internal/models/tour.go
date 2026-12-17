@@ -222,7 +222,7 @@ type PlayTourScene struct {
 
 	StartHold           int     `json:"start_hold" gorm:"column:start_hold;default:0"`           // milliseconds to stay on the start view before moving
 	MoveDuration        int     `json:"move_duration" gorm:"column:move_duration;default:5000"` // milliseconds
-	WaitDuration        int     `json:"wait_duration" gorm:"column:wait_duration;default:2000"` // milliseconds
+	WaitDuration        int     `json:"wait_duration" gorm:"column:wait_duration"`              // milliseconds (no GORM default so explicit 0 isn't overwritten with 2000)
 	TransitionDirection string  `json:"transition_direction" gorm:"column:transition_direction;default:forward"`
 	Title               *string `json:"title,omitempty" gorm:"column:title"`
 	Description         *string `json:"description,omitempty" gorm:"column:description"`
